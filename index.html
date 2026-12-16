@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HonestLife Studio</title>
-<meta name="claude:search" content="Website for HonestLife Studio, a small studio that makes free Android apps and calm one-hour music videos. It lists four apps, each with an honesty label that says plainly what ads it shows and what happens to your data. Deep teal page with a coral-to-teal script logo, in English and Arabic, like an indie developer's home page.">
+<meta name="claude:search" content="Website for HonestLife Studio, a small studio that makes free Android apps and calm one-hour music videos. It lists four apps, each with an honesty label that says plainly what ads it shows and what happens to your data. Clean white page with blue and grey accents and a script logo, in English and Arabic, like an indie developer's home page.">
 <meta name="description" content="HonestLife Studio makes small Android apps and calm music videos. Every app comes with an honesty label: what ads it shows, and what happens to your data.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Unbounded:wght@500;700&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b2f2d;--deep:#072220;--ink:#fbf1e6;--soft:#b9d2cc;--coral:#ff6b5e;--peach:#ffb266;--mint:#78d49e;--teal:#2ec4b6;--paper:#fffaf2;--rule:#1c1b19;
---grad:linear-gradient(90deg,#ff6b5e,#ffb266 42%,#78d49e 72%,#2ec4b6);
+:root{color-scheme:light;--bg:#ffffff;--deep:#f2f5f9;--ink:#16202e;--soft:#5d6878;--coral:#1f5fd6;--peach:#3b82f6;--mint:#93b4e8;--teal:#1f5fd6;--paper:#ffffff;--rule:#16202e;--line:#dfe4eb;
+--grad:linear-gradient(90deg,#123f9c,#1f5fd6 45%,#5b8fe6 75%,#8a98ab);
 --disp:"Unbounded","Arial Black",system-ui,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 [lang=ar]{--disp:"IBM Plex Sans Arabic",system-ui,sans-serif;--body:"IBM Plex Sans Arabic",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
@@ -30,15 +30,15 @@ p{margin:0}
 :focus-visible{outline:3px solid var(--peach);outline-offset:3px;border-radius:6px}
 
 /* top bar */
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1340px;margin-inline:auto}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo img{height:56px;width:auto}
-.logo span{font:600 13px/1 var(--body);color:var(--soft);border:1px solid #ffffff30;border-radius:99px;padding:6px 10px}
+.logo span{font:600 13px/1 var(--body);color:var(--soft);border:1px solid var(--line);border-radius:99px;padding:6px 10px}
 nav{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 nav a{text-decoration:none;padding:10px 12px;border-radius:99px;color:var(--soft);font-weight:600;font-size:15px}
-nav a:hover{color:var(--ink);background:#ffffff12}
-#lang{font:600 15px var(--body);color:var(--bg);background:var(--ink);border:0;border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer}
+nav a:hover{color:var(--ink);background:#eef2f8}
+#lang{font:600 15px var(--body);color:#fff;background:var(--ink);border:0;border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer}
 @media(max-width:700px){nav a{display:none}.logo img{height:44px}}
 
 /* hero */
@@ -48,14 +48,14 @@ nav a:hover{color:var(--ink);background:#ffffff12}
 [lang=ar] .hero .script{direction:ltr}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
-.btn.main{background:var(--coral);border-color:var(--coral);color:#2a0905}
+.btn.main{background:var(--coral);border-color:var(--coral);color:#fff}
 .btn:hover{transform:translateY(-2px)}
 /* the picture: a fanned hand of app tiles over a phone */
 .stage{position:relative;aspect-ratio:1/1.02;max-width:620px;justify-self:center;width:100%}
-.stage::before{content:"";position:absolute;inset:8% 6% 4%;border-radius:50%;background:radial-gradient(closest-side,#2ec4b655,#ff6b5e22 60%,transparent)}
-.phone{position:absolute;left:30%;top:2%;width:42%;aspect-ratio:9/19;border-radius:34px;background:#111;padding:9px;box-shadow:0 40px 70px #0008,inset 0 0 0 2px #333;transform:rotate(4deg)}
+.stage::before{content:"";position:absolute;inset:8% 6% 4%;border-radius:50%;background:radial-gradient(closest-side,#3b82f633,#8a98ab22 60%,transparent)}
+.phone{position:absolute;left:30%;top:2%;width:42%;aspect-ratio:9/19;border-radius:34px;background:#111;padding:9px;box-shadow:0 40px 70px #16202e40,inset 0 0 0 2px #333;transform:rotate(4deg)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;border-radius:26px}
-.tile{position:absolute;width:34%;aspect-ratio:1;border-radius:26%;overflow:hidden;box-shadow:0 22px 40px #0007,0 0 0 1px #ffffff18;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tile{position:absolute;width:34%;aspect-ratio:1;border-radius:26%;overflow:hidden;box-shadow:0 22px 40px #16202e38,0 0 0 1px #16202e14;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .tile img{width:100%;height:100%}
 .tile b{position:absolute;inset:auto 0 0;padding:6px;font:600 12px/1.2 var(--body);text-align:center;color:#fff;background:linear-gradient(transparent,#000a)}
 .t1{left:2%;top:46%;transform:rotate(-14deg)}
@@ -66,7 +66,7 @@ nav a:hover{color:var(--ink);background:#ffffff12}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.stage{max-width:440px}}
 
 /* ticker */
-.ticker{background:var(--coral);color:#2a0905;overflow:hidden;white-space:nowrap;font:700 clamp(15px,1.6vw,19px)/1 var(--disp);padding:16px 0}
+.ticker{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;font:700 clamp(15px,1.6vw,19px)/1 var(--disp);padding:16px 0}
 .ticker div{display:inline-block;animation:run 38s linear infinite}
 .ticker span{padding-inline:22px}
 @keyframes run{to{transform:translateX(-50%)}}
@@ -76,19 +76,19 @@ nav a:hover{color:var(--ink);background:#ffffff12}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(28px,4vw,56px)}
 .intro p{color:var(--soft)}
 @media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}}
-.app{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,52px);border-top:1px solid #ffffff22;align-items:start}
+.app{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,52px);border-top:1px solid var(--line);align-items:start}
 .app:nth-child(even) .label{order:-1}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.app:nth-child(even) .label{order:0}}
 .who{display:flex;gap:18px;align-items:center;margin-bottom:16px}
-.who img{width:88px;height:88px;border-radius:22px;box-shadow:0 12px 26px #0006;flex:none}
+.who img{width:88px;height:88px;border-radius:22px;box-shadow:0 12px 26px #16202e30;flex:none}
 .who small{display:block;color:var(--soft);font-size:15px;margin-top:6px}
 .app .say{font-size:18px;max-width:36em}
 .app ul{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 20px}
 .app li{padding-inline-start:22px;position:relative;color:var(--soft)}
 .app li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:10px;height:10px;border-radius:3px;background:var(--c,var(--teal));transform:rotate(45deg)}
 .get{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:#ffffff14;font-weight:600;font-size:15px}
-.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--peach);box-shadow:0 0 0 4px #ffb26633}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:#eef2f8;font-weight:600;font-size:15px}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--peach);box-shadow:0 0 0 4px #3b82f633}
 .get .note{color:var(--soft);font-size:15px}
 .shots{display:flex;gap:10px;margin-top:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .shots img{width:132px;border-radius:14px;scroll-snap-align:start;flex:none}
@@ -105,20 +105,20 @@ nav a:hover{color:var(--ink);background:#ffffff12}
 .label .fine{font-size:13px;padding-top:8px;line-height:1.45}
 
 /* rules band */
-.rules{background:var(--paper);color:#10201e}
+.rules{background:#eaf0f8;color:var(--ink)}
 .rules h2{max-width:20em}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(24px,4vw,48px)}
 .three div{border-top:6px solid var(--rule);padding-top:16px}
 .three strong{display:block;font:700 clamp(36px,5vw,64px)/1 var(--disp);color:var(--coral);margin-bottom:10px}
-.three div:nth-child(2) strong{color:#13958a}.three div:nth-child(3) strong{color:#c97a1c}
+.three div:nth-child(2) strong{color:#123f9c}.three div:nth-child(3) strong{color:#6b7787}
 @media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}}
 
 /* videos */
 .videos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;background:var(--deep)}
-.screen{aspect-ratio:16/9;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(180deg,#1d3d5a,#0e2236 55%,#0a1a26);box-shadow:0 30px 60px #0008}
+.screen{aspect-ratio:16/9;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(180deg,#1d3d5a,#0e2236 55%,#0a1a26);box-shadow:0 30px 60px #16202e40}
 .screen .moon{position:absolute;right:16%;top:14%;width:14%;aspect-ratio:1;border-radius:50%;background:#ffe9c7;box-shadow:0 0 50px #ffe9c780}
-.screen .hill{position:absolute;bottom:0;left:-10%;right:-10%;height:42%;background:#0b2f2d;border-radius:50% 50% 0 0}
-.screen .hill.b{height:30%;left:30%;background:#072220}
+.screen .hill{position:absolute;bottom:0;left:-10%;right:-10%;height:42%;background:#2b3a52;border-radius:50% 50% 0 0}
+.screen .hill.b{height:30%;left:30%;background:#1a2537}
 .screen .play{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:76px;height:54px;border-radius:16px;background:var(--coral);display:grid;place-items:center}
 .screen .play::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:4px}
 .screen .len{position:absolute;right:12px;bottom:12px;background:#000c;color:#fff;font:600 13px var(--body);padding:3px 8px;border-radius:6px}
@@ -126,7 +126,7 @@ nav a:hover{color:var(--ink);background:#ffffff12}
 .videos p{color:var(--soft);margin-top:16px}
 @media(max-width:820px){.videos{grid-template-columns:minmax(0,1fr)}}
 
-footer{background:var(--deep);border-top:1px solid #ffffff18}
+footer{background:var(--deep);border-top:1px solid var(--line)}
 .foot{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;color:var(--soft);font-size:15px}
 .foot img{height:60px;width:auto}
 .foot a{color:var(--ink)}
@@ -202,22 +202,22 @@ footer{background:var(--deep);border-top:1px solid #ffffff18}
 <script>
 {
 const apps=[
- {id:'timer',c:'#ff6b5e',img:'timer.png',shots:['timer-01.webp','timer-02.webp','timer-03.webp'],
+ {id:'timer',c:'#1f5fd6',img:'timer.png',shots:['timer-01.webp','timer-02.webp','timer-03.webp'],
   en:{n:'Interval Timer: Fully Moldable',k:'For study, training and cooking',s:'An interval timer you shape to anything: study sessions, workouts, stretching, cooking, breathing or practice. A big countdown ring, a voice coach and alerts you can feel.',f:['Rounds, sets, rests and your own intervals','Voice coach that counts down 3, 2, 1','Your own alert sounds, or silent vibration','Edge lights that glow with each alert','English, Arabic, French, Spanish, Chinese','Keeps running with the screen off'],
    ads:'1 small card among the presets',full:'After every 5th finished session, at least 45 min apart',never:'During a workout or on the running timer',data:'Stays on your phone',extra:'A one-time purchase removes every ad for good'},
   ar:{n:'مؤقت الفترات: قابل للتشكيل',k:'للدراسة والتمرين والطبخ',s:'مؤقت فترات تشكّله كما تريد: جلسات الدراسة، والتمارين، والإطالة، والطبخ، والتنفس، والتدريب. حلقة عدّ تنازلي كبيرة، ومدرب صوتي، وتنبيهات تشعر بها.',f:['جولات ومجموعات واستراحات وفترات خاصة بك','مدرب صوتي يعدّ 3، 2، 1','أصوات تنبيه خاصة بك أو اهتزاز صامت','أضواء على حافة الشاشة مع كل تنبيه','العربية والإنجليزية والفرنسية والإسبانية والصينية','يستمر والشاشة مطفأة'],
    ads:'بطاقة صغيرة واحدة بين القوالب',full:'بعد كل 5 جلسات مكتملة، بفارق 45 دقيقة على الأقل',never:'أثناء التمرين أو على شاشة المؤقت',data:'تبقى على هاتفك',extra:'شراء واحد صغير يزيل كل الإعلانات نهائيًا'}},
- {id:'orca',c:'#7b5cff',img:'orca.png',
+ {id:'orca',c:'#6b7787',img:'orca.png',
   en:{n:'Orca Quiz Grader',k:'Grade a class by voice',s:'Import your class list from Excel, say a student\'s name, say the grade, and export the sheet. Made for teachers who grade stacks of quizzes.',f:['Arabic and English names and numbers','Hands-free mode with read-back','Several grade columns with range checks','Export to Excel or CSV, or share','Statistics, search and filters','Light or dark, seven accent colors'],
    ads:'1 small card on the home screen',full:'After every 3rd export or share, at least 30 min apart',never:'While you are grading hands-free',data:'Stays on your phone',extra:'Your class lists are never uploaded'},
   ar:{n:'أوركا لتصحيح الاختبارات',k:'صحّح الصف بصوتك',s:'استورد قائمة الطلاب من Excel، وقل اسم الطالب ثم الدرجة، ثم صدّر الجدول. صُمّم للمدرّسين الذين يصحّحون أكوامًا من الاختبارات.',f:['أسماء وأرقام بالعربية والإنجليزية','وضع بلا يدين مع إعادة القراءة','عدة أعمدة درجات مع فحص المدى','تصدير إلى Excel أو CSV أو مشاركة','إحصاءات وبحث وتصفية','فاتح أو داكن، وسبعة ألوان'],
    ads:'بطاقة صغيرة واحدة في الشاشة الرئيسية',full:'بعد كل 3 عمليات تصدير أو مشاركة، بفارق 30 دقيقة على الأقل',never:'أثناء التصحيح بلا يدين',data:'تبقى على هاتفك',extra:'قوائم طلابك لا تُرفع إلى أي مكان'}},
- {id:'copy',c:'#ff5a4a',img:'copy.png',
+ {id:'copy',c:'#3b82f6',img:'copy.png',
   en:{n:'Copy Autopaster',k:'Never lose something you copied',s:'Saves everything you copy, text, links, pictures and files, into boards you can search, reuse and export. Matching clips appear above your keyboard as you type.',f:['Session or always-on capture','Suggestions while you type, in any app','Pin, edit, merge and add notes','Export to PDF, HTML, Markdown, CSV','Skips passwords marked sensitive','Choose apps it never saves from'],
    ads:'1 small card among your clips',full:'After every 3rd export or share, at least 1 hour apart',never:'While you copy or paste',data:'Stays on your phone',extra:'Accessibility service only if you turn it on'},
   ar:{n:'Copy Autopaster - حافظة تلقائية',k:'لا يضيع منك شيء نسخته',s:'يحفظ كل ما تنسخه، من نصوص وروابط وصور وملفات، في لوحات يمكنك البحث فيها وإعادة استخدامها وتصديرها. وتظهر المقاطع المطابقة فوق لوحة المفاتيح أثناء الكتابة.',f:['التقاط لجلسة أو دائمًا','اقتراحات أثناء الكتابة في أي تطبيق','تثبيت وتعديل ودمج وإضافة ملاحظات','تصدير PDF وHTML وMarkdown وCSV','يتجاهل كلمات المرور المعلّمة كحساسة','اختر تطبيقات لا يحفظ منها أبدًا'],
    ads:'بطاقة صغيرة واحدة بين مقاطعك',full:'بعد كل 3 عمليات تصدير أو مشاركة، بفارق ساعة على الأقل',never:'أثناء النسخ أو اللصق',data:'تبقى على هاتفك',extra:'خدمة إمكانية الوصول فقط إذا شغّلتها'}},
- {id:'pen',c:'#5b6cff',img:'pen.png',
+ {id:'pen',c:'#9aa5b4',img:'pen.png',
   en:{n:'Overlay Pen',k:'Draw on top of any app',s:'Sketch over whatever is on your screen with your stylus or finger. A floating button opens the pen above any app, on phones, tablets, foldables and Chromebooks.',f:['Floating pen button over every app','Made for tablets with a stylus','Pens, highlighter and eraser','Your drawings never leave the device','Works with Android 8 and newer','Light and dark themes'],
    ads:'1 small card on the start screen',full:'At most every 4th time you start the pen, at least 1 hour apart',never:'While you are drawing',data:'Stays on your device',extra:'Drawings and settings are not collected'},
   ar:{n:'قلم فوق التطبيقات',k:'ارسم فوق أي تطبيق',s:'ارسم فوق كل ما على شاشتك بقلمك أو بإصبعك. زر عائم يفتح القلم فوق أي تطبيق، على الهواتف والأجهزة اللوحية والقابلة للطي وأجهزة Chromebook.',f:['زر قلم عائم فوق كل التطبيقات','مصمّم للأجهزة اللوحية مع القلم','أقلام وقلم تمييز وممحاة','رسوماتك لا تغادر الجهاز','يعمل على Android 8 وأحدث','سمات فاتحة وداكنة'],
